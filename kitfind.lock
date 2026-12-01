@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-21T14:16:32.730341+00:00",
+  "generated_at": "2026-12-01T21:45:32.381032+00:00",
   "sources": [
     {
       "url": "https://github.com/obra/superpowers",
@@ -10,12 +10,12 @@
     {
       "url": "https://github.com/sickn33/antigravity-awesome-skills",
       "ref": "main",
-      "commit": "e6fb3ca87fc820e176028dfd2333aecc1856beff"
+      "commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2"
     },
     {
       "url": "https://github.com/mattpocock/skills",
       "ref": "main",
-      "commit": "abeeaf95660ba9e8b7c753eb38f441ca707a8823"
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     {
       "url": "https://github.com/affaan-m/everything-claude-code",
@@ -30,17 +30,17 @@
     {
       "url": "https://github.com/alirezarezvani/claude-skills",
       "ref": "main",
-      "commit": "5909a72e62b5fbb809935fb6a55b58bdbe175074"
+      "commit": "b0f2dfc1c27038155a910f7bc045d68b6e583a93"
     },
     {
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "ref": "main",
-      "commit": "ec59a29a03d5c40f73ab40878df04860bc00e876"
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     {
       "url": "https://github.com/addyosmani/agent-skills",
       "ref": "main",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
+      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
     },
     {
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
@@ -50,7 +50,7 @@
     {
       "url": "https://github.com/coreyhaines31/marketingskills",
       "ref": "main",
-      "commit": "5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1"
+      "commit": "68882ca594fc09dccb6385118df4b06ded66a26e"
     },
     {
       "url": "https://github.com/anthropics/skills",
@@ -60,12 +60,12 @@
     {
       "url": "https://github.com/kepano/obsidian-skills",
       "ref": "main",
-      "commit": "b110b2f8e9eb1f287892f937050dfd40af862cbb"
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
     },
     {
       "url": "https://github.com/Imbad0202/academic-research-skills",
       "ref": "main",
-      "commit": "00315dfea67cba974583debae32b77bdce659301"
+      "commit": "e463920b0d4e04d140369400c1f57b278505891c"
     },
     {
       "url": "https://github.com/vercel-labs/agent-skills",
@@ -90,22 +90,22 @@
     {
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "ref": "main",
-      "commit": "58d1a83d9207c96c9fb4934589b8b5967849dfdb"
+      "commit": "fee989473c030702c76a8e3e9df69f06cf49fb85"
     },
     {
       "url": "https://github.com/Xquik-dev/x-twitter-scraper",
       "ref": "master",
-      "commit": "f50422fbf46876a48df9b12237d37e1e31b4f081"
+      "commit": "dbf452cc9bb4cbfd6a19cd95e483812e1eddd8cb"
     },
     {
       "url": "https://github.com/cursor/plugins",
       "ref": "main",
-      "commit": "792440e8a560a4a3f63748cdee70491ecd412982"
+      "commit": "49bee94fc8ff73daa26479d9e228131f4ade5d49"
     },
     {
       "url": "https://github.com/yylo-dev/yylo-skills",
       "ref": "main",
-      "commit": "035023f66153d032d08da9203eb15f0cdaedb616"
+      "commit": "a4ec0f656e3027000cb934af40bf32bc2094392a"
     },
     {
       "url": "https://github.com/f-o-x11/deed-page-skill",

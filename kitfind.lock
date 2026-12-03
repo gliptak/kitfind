@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T21:45:32.381032+00:00",
+  "generated_at": "2026-12-03T14:19:15.494545+00:00",
   "sources": [
     {
       "url": "https://github.com/obra/superpowers",
@@ -10,12 +10,12 @@
     {
       "url": "https://github.com/sickn33/antigravity-awesome-skills",
       "ref": "main",
-      "commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2"
+      "commit": "00a4cf931d73804619de50f776cf406a85a77844"
     },
     {
       "url": "https://github.com/mattpocock/skills",
       "ref": "main",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+      "commit": "793bb190af8077b579b3d0e1b6dcfc5f41c21f6f"
     },
     {
       "url": "https://github.com/affaan-m/everything-claude-code",
@@ -30,7 +30,7 @@
     {
       "url": "https://github.com/alirezarezvani/claude-skills",
       "ref": "main",
-      "commit": "b0f2dfc1c27038155a910f7bc045d68b6e583a93"
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61"
     },
     {
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
@@ -40,7 +40,7 @@
     {
       "url": "https://github.com/addyosmani/agent-skills",
       "ref": "main",
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488"
     },
     {
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
@@ -55,7 +55,7 @@
     {
       "url": "https://github.com/anthropics/skills",
       "ref": "main",
-      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6"
     },
     {
       "url": "https://github.com/kepano/obsidian-skills",
@@ -65,7 +65,7 @@
     {
       "url": "https://github.com/Imbad0202/academic-research-skills",
       "ref": "main",
-      "commit": "e463920b0d4e04d140369400c1f57b278505891c"
+      "commit": "97ae9e7961b6efd1faf6b3b9161c8460fa3dccd0"
     },
     {
       "url": "https://github.com/vercel-labs/agent-skills",
@@ -90,7 +90,7 @@
     {
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "ref": "main",
-      "commit": "fee989473c030702c76a8e3e9df69f06cf49fb85"
+      "commit": "2346bcd68bb2958fc6404e894ecf1f98ceb44e45"
     },
     {
       "url": "https://github.com/Xquik-dev/x-twitter-scraper",
@@ -100,7 +100,7 @@
     {
       "url": "https://github.com/cursor/plugins",
       "ref": "main",
-      "commit": "49bee94fc8ff73daa26479d9e228131f4ade5d49"
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6"
     },
     {
       "url": "https://github.com/yylo-dev/yylo-skills",

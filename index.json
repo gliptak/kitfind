@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T21:45:32.408531+00:00",
+  "generated_at": "2026-12-03T14:19:15.526255+00:00",
   "catalog": {
     "sources": [
       {
@@ -8,23 +8,23 @@
         "ref": "main",
         "description": "Agentic skills framework & software development methodology",
         "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-        "fetched_at": "2026-12-01T21:43:12.243291+00:00",
+        "fetched_at": "2026-12-03T14:16:12.958628+00:00",
         "skill_count": 15
       },
       {
         "url": "https://github.com/sickn33/antigravity-awesome-skills",
         "ref": "main",
         "description": "1,400+ agentic skills for Claude Code, Cursor, Codex, Gemini CLI, and more",
-        "commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
-        "fetched_at": "2026-12-01T21:43:30.261781+00:00",
-        "skill_count": 10201
+        "commit": "00a4cf931d73804619de50f776cf406a85a77844",
+        "fetched_at": "2026-12-03T14:16:29.246489+00:00",
+        "skill_count": 10291
       },
       {
         "url": "https://github.com/mattpocock/skills",
         "ref": "main",
         "description": "Skills for real engineers \u2014 TDD, design, debugging, productivity",
-        "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-        "fetched_at": "2026-12-01T21:43:31.726197+00:00",
+        "commit": "793bb190af8077b579b3d0e1b6dcfc5f41c21f6f",
+        "fetched_at": "2026-12-03T14:16:30.769556+00:00",
         "skill_count": 40
       },
       {
@@ -32,7 +32,7 @@
         "ref": "main",
         "description": "ECC Tools \u2014 agent harness performance optimization system",
         "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
-        "fetched_at": "2026-12-01T21:43:33.566193+00:00",
+        "fetched_at": "2026-12-03T14:16:32.548349+00:00",
         "skill_count": 984
       },
       {
@@ -40,31 +40,31 @@
         "ref": "main",
         "description": "Open-source registry of reusable Claude skills",
         "commit": "d5ce8060d289df28aa1468c3f069e07f871038c4",
-        "fetched_at": "2026-12-01T21:43:34.201123+00:00",
+        "fetched_at": "2026-12-03T14:16:32.998437+00:00",
         "skill_count": 5
       },
       {
         "url": "https://github.com/alirezarezvani/claude-skills",
         "ref": "main",
         "description": "Curated collection of Claude Code skills",
-        "commit": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
-        "fetched_at": "2026-12-01T21:43:36.393896+00:00",
-        "skill_count": 434
+        "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "fetched_at": "2026-12-03T14:16:35.105231+00:00",
+        "skill_count": 435
       },
       {
         "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
         "ref": "main",
         "description": "AI scientist skills \u2014 biology, chemistry, medicine, and drug discovery",
         "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
-        "fetched_at": "2026-12-01T21:43:43.567929+00:00",
+        "fetched_at": "2026-12-03T14:16:40.704813+00:00",
         "skill_count": 177
       },
       {
         "url": "https://github.com/addyosmani/agent-skills",
         "ref": "main",
         "description": "Production-grade engineering skills for AI coding agents",
-        "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-        "fetched_at": "2026-12-01T21:43:44.038522+00:00",
+        "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "fetched_at": "2026-12-03T14:16:41.032665+00:00",
         "skill_count": 26
       },
       {
@@ -72,7 +72,7 @@
         "ref": "master",
         "description": "Curated list of Claude skills and tools for workflow automation",
         "commit": "be2a406907dbc61b73e6827ded415c96139d13a2",
-        "fetched_at": "2026-12-01T21:43:45.027508+00:00",
+        "fetched_at": "2026-12-03T14:16:41.944042+00:00",
         "skill_count": 864
       },
       {
@@ -80,15 +80,15 @@
         "ref": "main",
         "description": "Marketing skills \u2014 CRO, copywriting, SEO, analytics, and growth engineering",
         "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
-        "fetched_at": "2026-12-01T21:43:45.672553+00:00",
+        "fetched_at": "2026-12-03T14:16:42.312427+00:00",
         "skill_count": 53
       },
       {
         "url": "https://github.com/anthropics/skills",
         "ref": "main",
         "description": "Anthropic's official public Agent Skills repository",
-        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-        "fetched_at": "2026-12-01T21:43:46.265121+00:00",
+        "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+        "fetched_at": "2026-12-03T14:16:42.648507+00:00",
         "skill_count": 20
       },
       {
@@ -96,15 +96,15 @@
         "ref": "main",
         "description": "Skills for Obsidian \u2014 Markdown, Bases, JSON Canvas, and CLI tools",
         "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
-        "fetched_at": "2026-12-01T21:43:46.632161+00:00",
+        "fetched_at": "2026-12-03T14:16:42.837766+00:00",
         "skill_count": 7
       },
       {
         "url": "https://github.com/Imbad0202/academic-research-skills",
         "ref": "main",
         "description": "Academic research pipeline: research \u2192 write \u2192 review \u2192 revise \u2192 finalize",
-        "commit": "e463920b0d4e04d140369400c1f57b278505891c",
-        "fetched_at": "2026-12-01T21:43:48.394227+00:00",
+        "commit": "97ae9e7961b6efd1faf6b3b9161c8460fa3dccd0",
+        "fetched_at": "2026-12-03T14:16:44.359914+00:00",
         "skill_count": 5
       },
       {
@@ -112,7 +112,7 @@
         "ref": "main",
         "description": "Vercel's official collection of agent skills",
         "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-        "fetched_at": "2026-12-01T21:43:48.897431+00:00",
+        "fetched_at": "2026-12-03T14:16:44.659060+00:00",
         "skill_count": 9
       },
       {
@@ -120,7 +120,7 @@
         "ref": "main",
         "description": "Create beautiful slides using a coding agent's frontend skills",
         "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
-        "fetched_at": "2026-12-01T21:43:49.353737+00:00",
+        "fetched_at": "2026-12-03T14:16:44.875629+00:00",
         "skill_count": 1
       },
       {
@@ -128,7 +128,7 @@
         "ref": "main",
         "description": "Comprehensive AI research and engineering skills library",
         "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
-        "fetched_at": "2026-12-01T21:43:50.471188+00:00",
+        "fetched_at": "2026-12-03T14:16:46.496072+00:00",
         "skill_count": 98
       },
       {
@@ -136,15 +136,15 @@
         "ref": "main",
         "description": "Security research, vulnerability detection, and audit workflow skills",
         "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
-        "fetched_at": "2026-12-01T21:43:51.108651+00:00",
+        "fetched_at": "2026-12-03T14:16:46.945969+00:00",
         "skill_count": 99
       },
       {
         "url": "https://github.com/EveryInc/compound-engineering-plugin",
         "ref": "main",
         "description": "Compound engineering skills plugin",
-        "commit": "fee989473c030702c76a8e3e9df69f06cf49fb85",
-        "fetched_at": "2026-12-01T21:43:51.949793+00:00",
+        "commit": "2346bcd68bb2958fc6404e894ecf1f98ceb44e45",
+        "fetched_at": "2026-12-03T14:16:48.045163+00:00",
         "skill_count": 45
       },
       {
@@ -152,15 +152,15 @@
         "ref": "master",
         "description": "Xquik skill for X/Twitter data, monitoring, MCP, and API workflows",
         "commit": "dbf452cc9bb4cbfd6a19cd95e483812e1eddd8cb",
-        "fetched_at": "2026-12-01T21:43:53.029932+00:00",
+        "fetched_at": "2026-12-03T14:16:48.798075+00:00",
         "skill_count": 3
       },
       {
         "url": "https://github.com/cursor/plugins",
         "ref": "main",
         "description": "Cursor's official skills and plugins repository",
-        "commit": "49bee94fc8ff73daa26479d9e228131f4ade5d49",
-        "fetched_at": "2026-12-01T21:44:11.362106+00:00",
+        "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
+        "fetched_at": "2026-12-03T14:16:49.399390+00:00",
         "skill_count": 175
       },
       {
@@ -168,7 +168,7 @@
         "ref": "main",
         "description": "YYLO agent skills \u2014 Ledger tasks, wiki, workflows, artifacts, and benchmarks for coding agents",
         "commit": "a4ec0f656e3027000cb934af40bf32bc2094392a",
-        "fetched_at": "2026-12-01T21:44:11.749526+00:00",
+        "fetched_at": "2026-12-03T14:16:49.678960+00:00",
         "skill_count": 8
       },
       {
@@ -176,7 +176,7 @@
         "ref": "main",
         "description": "deed.page skill \u2014 publish files or a folder to a permanent public URL with one curl request",
         "commit": "75fb9a5699251b3838ef1e7237eb986a07af0d07",
-        "fetched_at": "2026-12-01T21:44:12.135244+00:00",
+        "fetched_at": "2026-12-03T14:16:49.874312+00:00",
         "skill_count": 1
       },
       {
@@ -184,27 +184,27 @@
         "ref": "main",
         "description": "The agent skills I use every day \u2014 Claude Code and Codex",
         "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
-        "fetched_at": "2026-12-01T21:44:12.450793+00:00",
+        "fetched_at": "2026-12-03T14:16:50.053575+00:00",
         "skill_count": 9
       }
     ],
     "stats": {
-      "total_skills": 5527,
+      "total_skills": 5558,
       "total_sources": 23,
       "by_domain": {
         "code-review": 781,
         "productivity": 751,
-        "ai-ml": 706,
-        "frontend": 621,
+        "ai-ml": 707,
+        "frontend": 622,
         "security": 356,
         "backend": 312,
-        "devops": 204,
-        "design": 172,
-        "data": 154,
-        "development": 153,
+        "devops": 208,
+        "design": 174,
+        "development": 164,
+        "data": 162,
         "business": 117,
         "writing": 114,
-        "testing": 109,
+        "testing": 110,
         "marketing": 108,
         "debugging": 82,
         "project-management": 82,
@@ -219,7 +219,7 @@
         "engineering": 23,
         "finance": 20,
         "seo": 20,
-        "mcp": 19,
+        "mcp": 20,
         "granular-workflow-bundle": 16,
         "api-integration": 15,
         "product": 13,
@@ -253,6 +253,7 @@
         "memory": 3,
         "communication": 3,
         "business-strategy": 3,
+        "database": 3,
         "agent-tooling": 3,
         "analysis": 3,
         "framework": 3,
@@ -263,11 +264,11 @@
         "growth": 3,
         "crm": 3,
         "skill-authoring": 2,
-        "database": 2,
         "career-jobs": 2,
         "quality": 2,
         "agent-evaluation": 2,
         "blockchain": 2,
+        "general": 2,
         "science": 2,
         "code": 2,
         "knowledge-management": 2,
@@ -302,7 +303,6 @@
         "travel": 1,
         "reasoning": 1,
         "learning": 1,
-        "general": 1,
         "consulting": 1,
         "context-optimization": 1,
         "collaboration": 1,
@@ -321,7 +321,7 @@
         "accounting": 1,
         "conversation-intelligence": 1
       },
-      "generated_at": "2026-12-01T21:44:12.461556+00:00"
+      "generated_at": "2026-12-03T14:16:50.064090+00:00"
     }
   },
   "skills": [
@@ -1255,6 +1255,53 @@
         "path": "skills/disciplinary-pip-tracker"
       },
       "id": "antigravity-awesome-skills/skills/disciplinary-pip-tracker",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "stac-catalog-validation",
+      "description": "Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and extensions.",
+      "body_preview": "# STAC Catalog Validation\n\n## Overview\n\nRun a version-aware, offline-capable validation workflow for SpatioTemporal Asset Catalog (**STAC**) `Catalog`, `Collection`, and `Item` JSON documents (`1.0.0` and `1.1.0`). The workflow separates **specification violations**, **cross-entity consistency findings**, **partial extension checks**, and **unverified remote resources** so static catalogs and metadata pipelines fail deterministically on broken temporal or spatial invariants without treating unpr",
+      "tags": [
+        "stac",
+        "geospatial",
+        "metadata",
+        "json-schema",
+        "validation",
+        "earth-observation"
+      ],
+      "triggers": [
+        "validate",
+        "stac",
+        "items",
+        "catalogs",
+        "collections",
+        "offline",
+        "across",
+        "schemas",
+        "temporal",
+        "rules",
+        "geometry",
+        "bbox",
+        "bounds",
+        "collection",
+        "links",
+        "local",
+        "assets",
+        "extensions"
+      ],
+      "domain": "data",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/stac-catalog-validation"
+      },
+      "id": "antigravity-awesome-skills/skills/stac-catalog-validation",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -5630,6 +5677,49 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "rust-cargo-feature-unification",
+      "description": "Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks.",
+      "body_preview": "# Rust Cargo Feature Unification\n\n## When to Use\n\n- `cargo check --workspace` succeeds while checking one workspace package fails on a feature-gated import.\n- A release build enables default features even though a dependency declaration uses `default-features = false`.\n- CI needs to verify a package, target, or feature selection that is built independently for shipping.\n\n## Prerequisites\n\n- Record `cargo --version`, `rustc --version`, the workspace resolver, and the exact package, target, and fe",
+      "tags": [
+        "rust",
+        "cargo",
+        "cargo-features",
+        "workspace",
+        "dependency-resolution",
+        "ci"
+      ],
+      "triggers": [
+        "rust",
+        "workspace",
+        "builds",
+        "package",
+        "fails",
+        "dependency",
+        "feature",
+        "appears",
+        "unexpectedly",
+        "needs",
+        "reliable",
+        "cargo",
+        "feature",
+        "checks"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "critical",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/rust-cargo-feature-unification"
+      },
+      "id": "antigravity-awesome-skills/skills/rust-cargo-feature-unification",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "traderspy-position-check",
       "description": "Health-check crypto futures positions the user describes, with TraderSpy data: liquidation and stop distance, multi-timeframe read, funding and top-trader side. Reports only; never tells the user to close or add.",
       "body_preview": "# TraderSpy Position Check\n\nA position check answers, in order: how much room is left before this position is taken away\n(liquidation), how much before the user's own plan says it is wrong (stop), what the chart and\nthe derivatives market are doing around it, and who else is positioned the same way. Report those\nfacts with numbers. The decision \u2014 hold, trim, close, add \u2014 belongs to the person whose money it\nis.\n\n## When to Use\n\n- Use when the user asks \"how's my position\", \"am I in trouble\", \"ho",
@@ -7615,6 +7705,54 @@
         "path": "skills/mcp-tool-developer"
       },
       "id": "antigravity-awesome-skills/skills/mcp-tool-developer",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "avro-schema-evolution-audit",
+      "description": "Audit Apache Avro writer-reader schema compatibility offline with binary encoding/decoding across defaults, numeric promotions, unions, aliases, enums, and direction rules.",
+      "body_preview": "# Avro Schema Evolution Audit\n\n## Overview\n\nVerify Apache **Avro** writer-reader schema evolution offline using real binary encoding and decoding (`fastavro.schemaless_writer` and `fastavro.schemaless_reader`) grounded in the Apache Avro `1.12.0` schema resolution specification. Tests concrete schema changes in both directions (`old writer -> new reader` and `new writer -> old reader`), asserts exact decoded payloads and `SchemaResolutionError` failures, and separates pairwise compatibility chec",
+      "tags": [
+        "avro",
+        "schema-evolution",
+        "serialization",
+        "compatibility",
+        "fastavro",
+        "testing"
+      ],
+      "triggers": [
+        "audit",
+        "apache",
+        "avro",
+        "writer-reader",
+        "schema",
+        "compatibility",
+        "offline",
+        "binary",
+        "encoding",
+        "decoding",
+        "across",
+        "defaults",
+        "numeric",
+        "promotions",
+        "unions",
+        "aliases",
+        "enums",
+        "direction",
+        "rules"
+      ],
+      "domain": "data",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/avro-schema-evolution-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/avro-schema-evolution-audit",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -10376,6 +10514,55 @@
         "path": "skills/shopify-development"
       },
       "id": "antigravity-awesome-skills/skills/shopify-development",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "oci-image-platform-audit",
+      "description": "Audit local OCI Image Layout v1.1.1 directories offline for index/manifest media types, blob digests and sizes, platform vs. config OS/arch/variant alignment, and non-image artifacts.",
+      "body_preview": "# OCI Image Platform Audit\n\n## Overview\n\nInspect local **OCI Image Layout v1.1.1** directories strictly offline without starting a Docker daemon, pulling from remote registries, extracting filesystem layer tarballs, or executing containers. Verifies `oci-layout`, `index.json`, media types, `sha256` blob existence and byte sizes, platform descriptor vs. image config `os`/`architecture`/`variant` alignment, duplicate/ambiguous platform entries, and non-image artifact descriptors.\n\nDistinction from",
+      "tags": [
+        "oci",
+        "container-image",
+        "multi-arch",
+        "platform",
+        "digest",
+        "audit"
+      ],
+      "triggers": [
+        "audit",
+        "local",
+        "oci",
+        "image",
+        "layout",
+        "directories",
+        "offline",
+        "index",
+        "manifest",
+        "media",
+        "types",
+        "blob",
+        "digests",
+        "sizes",
+        "platform",
+        "config",
+        "arch",
+        "variant",
+        "alignment",
+        "non-image"
+      ],
+      "domain": "devops",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/oci-image-platform-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/oci-image-platform-audit",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -15524,6 +15711,50 @@
         "path": "skills/frontend-mobile-development-component-scaffold"
       },
       "id": "antigravity-awesome-skills/skills/frontend-mobile-development-component-scaffold",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "sqlx-sqlite-transactions",
+      "description": "Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together.",
+      "body_preview": "# SQLx SQLite Transactions\n\n## When to Use\n\n- A Rust repository method leaves partial database state after an error or rollback.\n- A request holds a transaction and times out while acquiring another SQLx pool connection.\n- A service creates or updates several related rows and needs to prove they commit as one unit.\n\n## Prerequisites\n\n- Inspect the installed SQLx version and database/runtime features in `Cargo.toml` and `Cargo.lock`. The example uses SQLx 0.9.1 with Tokio and SQLite.\n- Identify w",
+      "tags": [
+        "rust",
+        "sqlx",
+        "sqlite",
+        "connection-pool",
+        "transactions",
+        "rollback"
+      ],
+      "triggers": [
+        "rust",
+        "sqlx",
+        "writes",
+        "survive",
+        "sqlite",
+        "rollback",
+        "operation",
+        "hangs",
+        "small",
+        "pool",
+        "multiple",
+        "statements",
+        "must",
+        "commit",
+        "together"
+      ],
+      "domain": "database",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "critical",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/sqlx-sqlite-transactions"
+      },
+      "id": "antigravity-awesome-skills/skills/sqlx-sqlite-transactions",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -25512,6 +25743,55 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "wasm-component-wit-compatibility",
+      "description": "Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports, exports, signatures, types, resources, and binary components.",
+      "body_preview": "# WebAssembly Component WIT Compatibility\n\n## Overview\n\nCompare WebAssembly **Component Model WIT** world contracts offline using the real pinned **`wasm-tools`** parser (`wasm-tools component wit --json` and `wasm-tools component semver-check`) over both `.wit` packages and validated `.wasm` binary components, **without regular-expression scraping over WIT text** and **without executing WebAssembly code**. Verifies removed required exports, newly required host imports, parameter/result contract",
+      "tags": [
+        "webassembly",
+        "wasm",
+        "component-model",
+        "wit",
+        "wasm-tools",
+        "compatibility"
+      ],
+      "triggers": [
+        "audit",
+        "webassembly",
+        "component",
+        "model",
+        "wit",
+        "world",
+        "evolution",
+        "offline",
+        "pinned",
+        "wasm-tools",
+        "ast",
+        "semver-check",
+        "across",
+        "imports",
+        "exports",
+        "signatures",
+        "types",
+        "resources",
+        "binary",
+        "components"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/wasm-component-wit-compatibility"
+      },
+      "id": "antigravity-awesome-skills/skills/wasm-component-wit-compatibility",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "fp-ts-errors",
       "description": "Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. Use when implementing error handling patterns with fp-ts.",
       "body_preview": "# Practical Error Handling with fp-ts\n\nThis skill teaches you how to handle errors without try/catch spaghetti. No academic jargon - just practical patterns for real problems.\n\n## Detailed Guide\n\nRead [the detailed guide](references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide comp",
@@ -27668,6 +27948,53 @@
         "path": "skills/directory-listing-liveness-audit"
       },
       "id": "antigravity-awesome-skills/skills/directory-listing-liveness-audit",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "http-range-response-testing",
+      "description": "Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range.",
+      "body_preview": "# HTTP Range Response Testing\n\n## Overview\n\nRun deterministic loopback HTTP tests grounded in **RFC 9110 (HTTP Semantics, Sections 13.1.5 & 14)** for endpoints that explicitly promise byte-range support (`Accept-Ranges: bytes`). Verifies exact response bytes, inclusive boundaries, open-ended and suffix ranges, `206 Partial Content` + `Content-Range`, `416 Range Not Satisfiable`, matching vs. stale `If-Range`, `200 OK` fallback semantics, `Content-Length` consistency, and optional `multipart/byte",
+      "tags": [
+        "http",
+        "rfc9110",
+        "range-requests",
+        "partial-content",
+        "testing",
+        "api"
+      ],
+      "triggers": [
+        "verify",
+        "http",
+        "byte-range",
+        "server",
+        "behavior",
+        "deterministic",
+        "loopback",
+        "routes",
+        "across",
+        "partial",
+        "content",
+        "content-range",
+        "if-range",
+        "validators",
+        "suffix",
+        "open",
+        "ranges",
+        "multi-range"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/http-range-response-testing"
+      },
+      "id": "antigravity-awesome-skills/skills/http-range-response-testing",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -30297,6 +30624,54 @@
         "path": "skills/turborepo-caching"
       },
       "id": "antigravity-awesome-skills/skills/turborepo-caching",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "terraform-provider-lock-platform-audit",
+      "description": "Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors across checksums and trust limits.",
+      "body_preview": "# Terraform Provider Lock Platform Audit\n\n## Overview\n\nAudit Terraform `.terraform.lock.hcl` dependency lock files and CI platform matrices (`linux_amd64`, `windows_amd64`, `darwin_arm64`) offline using the real **`terraform providers lock -fs-mirror=...`** command in isolated temporary directories (`Terraform v1.17.2`) against local/synthetic filesystem provider mirrors. Verifies required provider source addresses and pinned versions, mirror package availability across every target platform, lo",
+      "tags": [
+        "terraform",
+        "lockfile",
+        "providers",
+        "multi-platform",
+        "checksums",
+        "audit"
+      ],
+      "triggers": [
+        "audit",
+        "terraform",
+        "lock",
+        "hcl",
+        "files",
+        "multi-platform",
+        "matrices",
+        "offline",
+        "pinned",
+        "terraform",
+        "providers",
+        "lock",
+        "synthetic",
+        "filesystem",
+        "mirrors",
+        "across",
+        "checksums",
+        "trust",
+        "limits"
+      ],
+      "domain": "devops",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/terraform-provider-lock-platform-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/terraform-provider-lock-platform-audit",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -41182,6 +41557,52 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "fda-483-readiness",
+      "description": "Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response.",
+      "body_preview": "# FDA Form 483 Readiness & 15-Business-Day Response\n\n## Overview\n\nGuides life-sciences quality, regulatory affairs, and manufacturing teams through FDA Form 483 inspection readiness, response-window planning, primary-source regulatory citation checks, and CAPA response structuring. FDA's March 2026 guidance is draft, nonbinding and scoped to drug CGMP inspections. Check the rules and current FDA guidance applicable to the inspected program separately.\n\n## When to Use\n\n- Use when a user receives ",
+      "tags": [
+        "fda",
+        "gxp",
+        "pharma",
+        "compliance",
+        "qmsr",
+        "iso-13485",
+        "medical-devices",
+        "audit"
+      ],
+      "triggers": [
+        "plan",
+        "voluntary",
+        "fda",
+        "form",
+        "response",
+        "estimate",
+        "business-day",
+        "fda",
+        "review",
+        "window",
+        "organize",
+        "evidence-based",
+        "corrective",
+        "action",
+        "response"
+      ],
+      "domain": "general",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "https://github.com/opvia/gxp-agent-skills",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/fda-483-readiness"
+      },
+      "id": "antigravity-awesome-skills/skills/fda-483-readiness",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "terraform-aws",
       "description": "Provision AWS infrastructure with Terraform. Create modules, manage state, and implement IaC best practices. Use when deploying AWS resources declaratively.",
       "body_preview": "## When to Use\n\n- Provisioning, hardening, or operating the infrastructure described in this skill within an authorized environment.\n\n\n# Terraform AWS\n\nProvision and manage AWS infrastructure with Terraform.\n\n## Provider Configuration\n\n```hcl\nterraform {\n  required_providers {\n    aws = {\n      source  = \"hashicorp/aws\"\n      version = \"~> 5.0\"\n    }\n  }\n  \n  backend \"s3\" {\n    bucket = \"terraform-state\"\n    key    = \"prod/terraform.tfstate\"\n    region = \"us-east-1\"\n  }\n}\n\nprovider \"aws\" {\n  reg",
@@ -41217,6 +41638,54 @@
         "path": "skills/terraform-aws"
       },
       "id": "antigravity-awesome-skills/skills/terraform-aws",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "sse-reconnect-replay-testing",
+      "description": "Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally.",
+      "body_preview": "# SSE Reconnect and Replay Testing\n\n## Overview\n\nVerify Server-Sent Events (**SSE**) stream correctness from the client perspective using deterministic loopback fixtures and a real WHATWG `EventSource` client (`eventsource` in Node.js or browser `window.EventSource`). This workflow isolates reconnect transport mechanics (`Last-Event-ID`, `retry:`, HTTP `204 No Content`, frame parsing) from application-level acknowledgment and deduplication.\n\nDistinction from existing streaming skills:\n- `neon-fu",
+      "tags": [
+        "sse",
+        "server-sent-events",
+        "eventsource",
+        "replay",
+        "testing",
+        "reliability"
+      ],
+      "triggers": [
+        "test",
+        "server-sent",
+        "events",
+        "sse",
+        "reconnect",
+        "last-event-id",
+        "replay",
+        "duplicate",
+        "gap",
+        "order",
+        "defects",
+        "cursor",
+        "expiry",
+        "http",
+        "termination",
+        "frame",
+        "edge",
+        "cases",
+        "locally"
+      ],
+      "domain": "testing",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/sse-reconnect-replay-testing"
+      },
+      "id": "antigravity-awesome-skills/skills/sse-reconnect-replay-testing",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -42363,6 +42832,55 @@
         "path": "skills/antigravity-skill-orchestrator"
       },
       "id": "antigravity-awesome-skills/skills/antigravity-skill-orchestrator",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "design-token-alias-validation",
+      "description": "Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extends, group $type inheritance, cycles, missing targets, and type mismatches.",
+      "body_preview": "# Design Token Alias Validation\n\n## Overview\n\nValidate a focused subset of the **Design Tokens Community Group (DTCG) Format Module `2025.10`** offline using `jsonschema==4.26.0` and `referencing==0.37.0`: verifies curly-brace `{group.token}` aliases, RFC 6901 JSON Pointer `$ref` references, group `$type` and `$extends` inheritance, multi-hop alias resolution inside leaf and composite values, circular reference detection, missing alias targets, and incompatible resolved token types.\n\nDistinction",
+      "tags": [
+        "design-tokens",
+        "dtcg",
+        "json-pointer",
+        "aliases",
+        "validation",
+        "design-systems"
+      ],
+      "triggers": [
+        "audit",
+        "dtcg",
+        "design-token",
+        "alias",
+        "chains",
+        "offline",
+        "across",
+        "curly-brace",
+        "references",
+        "json",
+        "pointer",
+        "ref",
+        "extends",
+        "group",
+        "type",
+        "inheritance",
+        "cycles",
+        "missing",
+        "targets",
+        "type"
+      ],
+      "domain": "design",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/design-token-alias-validation"
+      },
+      "id": "antigravity-awesome-skills/skills/design-token-alias-validation",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -45032,6 +45550,55 @@
         "path": "skills/hugging-face-datasets"
       },
       "id": "antigravity-awesome-skills/skills/hugging-face-datasets",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "npm-package-exports-audit",
+      "description": "Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing entrypoints, condition ordering bugs, and declaration mismatches.",
+      "body_preview": "# npm Package Exports Audit\n\n## Overview\n\nAudit the **actual packed tarball** (`.tgz`) from the perspective of downstream ESM, CommonJS, and TypeScript consumers. Packages routinely pass in-repo unit tests via workspace symlinks, TypeScript path aliases, or unbuilt source folders while breaking downstream installers because `files`, `.npmignore`, `publishConfig.exports`, condition ordering, or dual-module declaration files are wrong in the packed artifact.\n\nDistinction from existing skills:\n- `n",
+      "tags": [
+        "npm",
+        "exports",
+        "esm",
+        "commonjs",
+        "typescript",
+        "package-audit"
+      ],
+      "triggers": [
+        "audit",
+        "packed",
+        "npm",
+        "tarballs",
+        "package",
+        "json",
+        "exports",
+        "across",
+        "esm",
+        "commonjs",
+        "typescript",
+        "consumers",
+        "catch",
+        "missing",
+        "entrypoints",
+        "condition",
+        "ordering",
+        "bugs",
+        "declaration",
+        "mismatches"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/npm-package-exports-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/npm-package-exports-audit",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -50771,6 +51338,50 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "ai-video-pricing",
+      "description": "Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API.",
+      "body_preview": "# AI Video Pricing & Cost-Per-Clip Benchmark\n\n## Overview\n\nQuery live, evidence-verified pricing across the models, providers, and plans reported by the current endpoint, and calculate real-world usable cost-per-clip budgets (`1x` raw single-try vs. `2.5x` and `3x` retry tax).\n\nThis skill uses public read-only endpoints and the remote MCP server provided by [AIVideoWatch](https://aivideowatch.com) (`CC BY 4.0`). Unlike `seek-and-analyze-video` or `lanshu-create-ai-presenter-video`, it does not i",
+      "tags": [
+        "mcp",
+        "video-generation",
+        "pricing",
+        "finops",
+        "cost-estimation"
+      ],
+      "triggers": [
+        "query",
+        "live",
+        "video",
+        "model",
+        "pricing",
+        "direct",
+        "api",
+        "floors",
+        "x-3x",
+        "retry-adjusted",
+        "cost-per-clip",
+        "budgets",
+        "aivideowatch",
+        "mcp",
+        "rest",
+        "api"
+      ],
+      "domain": "mcp",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "https://github.com/watchingyourback1/ai-video-pricing-index/tree/e61d16c5911bb8ab35c2b6ff837aa56f5b34e8e5/skills/ai-video-pricing",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/ai-video-pricing"
+      },
+      "id": "antigravity-awesome-skills/skills/ai-video-pricing",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "opentofu-migration",
       "description": "Migrate from Terraform to OpenTofu with state compatibility, provider registry setup, and CI/CD pipeline updates. Use when adopting the open-source Terraform fork or evaluating license-free IaC.",
       "body_preview": "# OpenTofu Migration\n\nMigrate infrastructure-as-code from HashiCorp Terraform to the open-source OpenTofu fork.\n\n## When to Use This Skill\n\nUse this skill when:\n- Migrating from Terraform to OpenTofu for licensing reasons\n- Setting up a new IaC project and evaluating OpenTofu vs Terraform\n- Updating CI/CD pipelines to use OpenTofu\n- Configuring the OpenTofu provider registry\n\n## Prerequisites\n\n- Existing Terraform codebase (0.13+)\n- OpenTofu CLI installed\n- State backend access (S3, GCS, Azure B",
@@ -51282,7 +51893,7 @@
     {
       "name": "slack-gif-creator",
       "description": "A toolkit providing utilities and knowledge for creating animated GIFs optimized for Slack.",
-      "body_preview": "# Slack GIF Creator\n\nA toolkit providing utilities and knowledge for creating animated GIFs optimized for Slack.\n\nCatalog modification notice: clarified Slack recommendations and validator limits, corrected GIF duration/format checks and basic builder input handling. The bundled Apache-2.0 license text is retained; this review does not establish missing upstream authorship metadata.\n\nRun from the resolved skill root (or add it to the Python module path), using an isolated environment and the bun",
+      "body_preview": "# Slack GIF Creator\n\nA toolkit providing utilities and knowledge for creating animated GIFs optimized for Slack.\n\nCatalog modification notice: clarified Slack recommendations and validator limits, corrected GIF duration/format checks and basic builder input handling. The bundled Apache-2.0 license text is retained; this review does not establish missing upstream authorship metadata.\n\nRun from the resolved skill root (or add it to the Python module path), using Python 3.11 or later, an isolated e",
       "tags": [],
       "triggers": [
         "toolkit",
@@ -51938,6 +52549,53 @@
         "path": "skills/azure-communication-chat-java"
       },
       "id": "antigravity-awesome-skills/skills/azure-communication-chat-java",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "kubernetes-crd-storage-version-audit",
+      "description": "Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.storedVersions, served flags, conversion webhooks, and safe migration steps.",
+      "body_preview": "# Kubernetes CRD Storage Version Audit\n\n## Overview\n\nPerform a strictly read-only pre-flight audit comparing a saved current Kubernetes `CustomResourceDefinition` (`apiextensions.k8s.io/v1`) YAML manifest against a proposed replacement CRD manifest before changing served/storage versions or removing an old API version.\n\nDistinction from existing Kubernetes skills:\n- `kubernetes-ops`: covers live cluster workload deployments, scaling, Services, and `kubectl` operations rather than offline CRD `st",
+      "tags": [
+        "kubernetes",
+        "crd",
+        "storage-version",
+        "migration",
+        "validation",
+        "audit"
+      ],
+      "triggers": [
+        "audit",
+        "kubernetes",
+        "customresourcedefinition",
+        "storage",
+        "version",
+        "changes",
+        "read-only",
+        "against",
+        "saved",
+        "status",
+        "storedversions",
+        "served",
+        "flags",
+        "conversion",
+        "webhooks",
+        "safe",
+        "migration",
+        "steps"
+      ],
+      "domain": "devops",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/kubernetes-crd-storage-version-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/kubernetes-crd-storage-version-audit",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -56524,6 +57182,56 @@
         "path": "skills/remotion-interactivity"
       },
       "id": "antigravity-awesome-skills/skills/remotion-interactivity",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "git-brief",
+      "description": "Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studio views, CSV/Email/PDF exports, opt-in local AI session rollups, HMAC-signed team webhooks, and moderated community feedback triage from git repositories.",
+      "body_preview": "# Git Brief\n\n## Overview\n\nTurns single-repo or multi-repo local git history (and optional, privacy-sanitized local AI coding sessions from Antigravity, DSH, Claude Code, and Codex) into minimalist executive work briefs without mascots or external runtime dependencies. Produces 6 audience-ready templates (`daily`, `weekly`, `standup`, `exec`, `release`, `perf`), an offline-ready bilingual (`zh`/`en`) local Workplace Studio web UI (`git-brief serve`), formula-safe RFC 4180 CSV & Email HTML exports",
+      "tags": [
+        "git-brief",
+        "work-report",
+        "daily-report",
+        "weekly-report",
+        "standup",
+        "feedback-triage",
+        "developer-tools"
+      ],
+      "triggers": [
+        "generate",
+        "minimalist",
+        "executive",
+        "engineering",
+        "daily",
+        "weekly",
+        "standup",
+        "exec",
+        "release",
+        "perf",
+        "work",
+        "briefs",
+        "local",
+        "interactive",
+        "studio",
+        "views",
+        "csv",
+        "email",
+        "pdf",
+        "exports"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "critical",
+      "source_name": "https://github.com/Kirakila7/git-brief/blob/e422e00060b6ada3b79ac889e3da9b9ef62cc92a/skills/git-brief/SKILL.md",
+      "date_added": "2026-12-02",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/git-brief"
+      },
+      "id": "antigravity-awesome-skills/skills/git-brief",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -64572,6 +65280,54 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "multi-layer-seo-governance",
+      "description": "Govern cross-layer technical SEO across edge/CDN, backend API, SSR frontend, and CMS teams with ownership maps, decision locks, status discipline, and audit triage.",
+      "body_preview": "# Multi-Layer Technical SEO Governance\n\n## Overview\n\nLarge, multi-team SSR websites split SEO signals across four independent layers: CDN/Gateway/Nginx (`edge`), backend APIs (`be`), SSR frontends (`fe`), and CMS/editorial data (`data`). In practice, high-impact SEO regressions rarely come from missing basic meta tags\u2014they come from cross-layer drift: canonical\u2194redirect loops, blanket `4xx -> 404` status mapping during upstream auth or rate-limit errors, duplicate edge/app redirects, silent reve",
+      "tags": [
+        "seo",
+        "technical-seo",
+        "ssr",
+        "architecture",
+        "governance"
+      ],
+      "triggers": [
+        "govern",
+        "cross-layer",
+        "technical",
+        "seo",
+        "across",
+        "edge",
+        "cdn",
+        "backend",
+        "api",
+        "ssr",
+        "frontend",
+        "cms",
+        "teams",
+        "ownership",
+        "maps",
+        "decision",
+        "locks",
+        "status",
+        "discipline",
+        "audit"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-02",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/multi-layer-seo-governance"
+      },
+      "id": "antigravity-awesome-skills/skills/multi-layer-seo-governance",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "testing-patterns",
       "description": "Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.",
       "body_preview": "# Testing Patterns and Utilities\n\n## Testing Philosophy\n\n**Test-Driven Development (TDD):**\n- Write failing test FIRST\n- Implement minimal code to pass\n- Refactor after green\n- Never write production code without a failing test\n\n**Behavior-Driven Testing:**\n- Test behavior, not implementation\n- Focus on public APIs and business requirements\n- Avoid testing implementation details\n- Use descriptive test names that describe behavior\n\n**Factory Pattern:**\n- Create `getMockX(overrides?: Partial<X>)` ",
@@ -68647,6 +69403,53 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "onnx-opset-compatibility-audit",
+      "description": "Audit ONNX graph validity, IR/opset domain boundaries, CPU ONNX Runtime session creation, known-output numerical assertions, and custom-op limits offline.",
+      "body_preview": "# ONNX Opset Compatibility Audit\n\n## Overview\n\nVerify ONNX model files offline using pinned **`onnx==1.23.2`** and **`onnxruntime==1.31.0`** across three strictly separated stages: (1) ONNX structural graph validity (`onnx.checker.check_model`), (2) ONNX Runtime `InferenceSession` instantiation for concrete `ir_version` and `opset_import` domains, and (3) known-output numerical inference assertions (`np.allclose`). Explicitly exposes where a model passes `onnx.checker` yet fails runtime loading ",
+      "tags": [
+        "onnx",
+        "onnxruntime",
+        "opset",
+        "compatibility",
+        "ml-inference",
+        "verification"
+      ],
+      "triggers": [
+        "audit",
+        "onnx",
+        "graph",
+        "validity",
+        "opset",
+        "domain",
+        "boundaries",
+        "cpu",
+        "onnx",
+        "runtime",
+        "session",
+        "creation",
+        "known-output",
+        "numerical",
+        "assertions",
+        "custom-op",
+        "limits",
+        "offline"
+      ],
+      "domain": "data",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/onnx-opset-compatibility-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/onnx-opset-compatibility-audit",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "scroll-experience",
       "description": "Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narratives, and cinematic web experiences. Like NY Times interactives, Apple product pages, and award-winning web experiences.",
       "body_preview": "# Scroll Experience\n\nExpert in building immersive scroll-driven experiences - parallax storytelling,\nscroll animations, interactive narratives, and cinematic web experiences. Like\nNY Times interactives, Apple product pages, and award-winning web experiences.\nMakes websites feel like experiences, not just pages.\n\n**Role**: Scroll Experience Architect\n\nYou see scrolling as a narrative device, not just navigation. You create\nmoments of delight as users scroll. You know when to use subtle animations",
@@ -72195,6 +72998,55 @@
         "path": "skills/azure-monitor-opentelemetry-exporter-java"
       },
       "id": "antigravity-awesome-skills/skills/azure-monitor-opentelemetry-exporter-java",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "geoparquet-metadata-validation",
+      "description": "Audit local GeoParquet 1.1.0 files offline with PyArrow for valid geo JSON metadata, primary_column, physical Arrow column types, geometry types, CRS semantics, and bbox.",
+      "body_preview": "# GeoParquet Metadata Validation\n\n## Overview\n\nAudit local **GeoParquet 1.1.0** `.parquet` files read-only using PyArrow schema metadata (`pyarrow.parquet.read_schema`) without scanning remote object stores, loading full row groups into memory, or mutating source files. Verifies `geo` JSON schema metadata, supported GeoParquet version, `primary_column` existence, compatibility between declared column `encoding` and physical Arrow/Parquet types, `geometry_types`, missing vs. explicit-`null` `crs`",
+      "tags": [
+        "geoparquet",
+        "parquet",
+        "pyarrow",
+        "geospatial",
+        "metadata",
+        "validation"
+      ],
+      "triggers": [
+        "audit",
+        "local",
+        "geoparquet",
+        "files",
+        "offline",
+        "pyarrow",
+        "valid",
+        "geo",
+        "json",
+        "metadata",
+        "primary",
+        "column",
+        "physical",
+        "arrow",
+        "column",
+        "types",
+        "geometry",
+        "types",
+        "crs",
+        "semantics"
+      ],
+      "domain": "data",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/geoparquet-metadata-validation"
+      },
+      "id": "antigravity-awesome-skills/skills/geoparquet-metadata-validation",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -76012,6 +76864,47 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "optimize-react",
+      "description": "Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians.",
+      "body_preview": "# Speed up React\n\n## When to Use\n\nUse when a React or Next.js route loads slowly, an interaction lags, or a request waterfall or large first-load bundle delays what the user sees. For a hotspot inside a single React component, use `react-component-performance`.\n\n## Prerequisites\n\nUse a local production build or a fixed, authorized preview, a representative fixture and an available timer, React Profiler or browser trace. For a server timing, use a local route and record the point at which the res",
+      "tags": [
+        "react",
+        "nextjs",
+        "performance",
+        "profiling"
+      ],
+      "triggers": [
+        "measure",
+        "one",
+        "slow",
+        "react",
+        "next",
+        "route",
+        "trace",
+        "delay",
+        "fix",
+        "cause",
+        "compare",
+        "before",
+        "after",
+        "medians"
+      ],
+      "domain": "frontend",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "critical",
+      "source_name": "https://github.com/Heyvhuang/copybook-skills/blob/6897765df660b852aa2e472037e9b7fc387b9aab/plugins/skills/skills/optimize-react/SKILL.md",
+      "date_added": "2026-12-02",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/optimize-react"
+      },
+      "id": "antigravity-awesome-skills/skills/optimize-react",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "advanced-evaluation",
       "description": "Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels.",
       "body_preview": "# Advanced Evaluation\n\nThis skill covers production-grade techniques for evaluating LLM outputs using LLMs as judges. It synthesizes research from academic papers, industry practices, and practical implementation experience into actionable patterns for building reliable evaluation systems.\n\n**Key insight**: LLM-as-a-Judge is not a single technique but a family of approaches, each suited to different evaluation contexts. Choosing the right approach and mitigating known biases is the core competen",
@@ -77520,6 +78413,54 @@
         "path": "skills/tdd-workflows"
       },
       "id": "antigravity-awesome-skills/skills/tdd-workflows",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "prometheus-alert-rule-testing",
+      "description": "Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing states, for-duration clearing, labels, annotations, and missing series.",
+      "body_preview": "# Prometheus Alert Rule Testing\n\n## Overview\n\nVerify Prometheus alerting rules deterministically offline using the real **`promtool test rules`** command against synthetic `input_series` time series (`promtool==3.16.0`), without deploying Prometheus, touching live Alertmanager receivers, or implementing a custom PromQL evaluator. Tests pending vs. firing state transitions across `for` durations, early threshold clearing before firing, exact emitted `exp_labels` and templated `exp_annotations`, m",
+      "tags": [
+        "prometheus",
+        "promtool",
+        "alerting",
+        "promql",
+        "unit-testing",
+        "reliability"
+      ],
+      "triggers": [
+        "unit-test",
+        "prometheus",
+        "alerting",
+        "rules",
+        "offline",
+        "pinned",
+        "promtool",
+        "test",
+        "rules",
+        "across",
+        "pending",
+        "firing",
+        "states",
+        "for-duration",
+        "clearing",
+        "labels",
+        "annotations",
+        "missing",
+        "series"
+      ],
+      "domain": "devops",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/prometheus-alert-rule-testing"
+      },
+      "id": "antigravity-awesome-skills/skills/prometheus-alert-rule-testing",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -82162,6 +83103,54 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "epistemic-claim-hygiene",
+      "description": "Use when drafting or reviewing docs, READMEs, reports, or PRs with numbers, metrics, or dates; classifies claims as structural, floor, volatile, superseded, or retired to prevent stale figures and false precision.",
+      "body_preview": "# Epistemic Claim Hygiene\n\n## Overview\n\nAgents routinely quote unstable benchmark metrics as standing facts, turn conservative lower-bound floors into false decimals (e.g., rewriting `4M+` to `4.2M+`), copy collection counts that shrink as test suites evolve, or repeat previously invalidated numbers. This skill defines a five-class taxonomy (`Structural`, `Floor`, `Volatile`, `Superseded`, `Retired`) and per-class rewrite rules so every number, date, and metric written into outward documentation",
+      "tags": [
+        "documentation",
+        "verification",
+        "epistemic-hygiene",
+        "research-claims",
+        "technical-writing"
+      ],
+      "triggers": [
+        "drafting",
+        "reviewing",
+        "docs",
+        "readmes",
+        "reports",
+        "prs",
+        "numbers",
+        "metrics",
+        "dates",
+        "classifies",
+        "claims",
+        "structural",
+        "floor",
+        "volatile",
+        "superseded",
+        "retired",
+        "prevent",
+        "stale",
+        "figures",
+        "false"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/epistemic-claim-hygiene"
+      },
+      "id": "antigravity-awesome-skills/skills/epistemic-claim-hygiene",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "event-staffing-compliance",
       "description": "Assess worker-classification and compliance risk for temporary event staffing in the US and Canada \u2014 W-2 vs 1099, misclassification penalties, joint-employer liability, COI, and wage/hour rules. Includes live state-by-state lookups via MCP.",
       "body_preview": "# Event Staffing Compliance Assessment\n\nTemporary event staffing carries real legal exposure that event organizers\noften discover only after an incident: worker misclassification penalties,\njoint-employer liability, uninsured on-site injuries, and wage/hour\nviolations. Use this skill to help a user evaluate a staffing arrangement.\n\n## When to Use\n- Use this skill when the task matches this description: Assess worker-classification and compliance risk for temporary event staffing in the US and Ca",
@@ -82201,6 +83190,52 @@
         "path": "skills/event-staffing-compliance"
       },
       "id": "antigravity-awesome-skills/skills/event-staffing-compliance",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "rust-yrs-shared-map-identity",
+      "description": "Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization.",
+      "body_preview": "# Rust Yrs Shared Map Identity\n\n## When to Use\n\n- Two replicas add different fields offline and one entry disappears after synchronization.\n- Each client initializes a nested `MapPrelim` when a parent key is missing.\n- A shared document schema needs a top-level namespace or an initialization step for nested shared types.\n\n## Prerequisites\n\n- Record the Yrs version, the update encoding used by all peers, and the names and types of shared roots.\n- Identify which transaction integrates each nested ",
+      "tags": [
+        "rust",
+        "yrs",
+        "yjs",
+        "crdt",
+        "offline-sync",
+        "shared-map"
+      ],
+      "triggers": [
+        "rust",
+        "yrs",
+        "replicas",
+        "converge",
+        "lose",
+        "offline",
+        "edits",
+        "after",
+        "creating",
+        "nested",
+        "shared",
+        "maps",
+        "independently",
+        "designing",
+        "shared",
+        "map",
+        "initialization"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "critical",
+      "source_name": "self",
+      "date_added": "2026-12-02",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/rust-yrs-shared-map-identity"
+      },
+      "id": "antigravity-awesome-skills/skills/rust-yrs-shared-map-identity",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -83340,8 +84375,8 @@
     },
     {
       "name": "setsuzei-japan-tax-savings",
-      "description": "Estimate how much Japanese income and resident tax a freelancer can still save before year-end (furusato nozei limit, iDeCo, mutual aid, blue-return deduction) by running the setsuzei CLI.",
-      "body_preview": "# Setsuzei: Japanese Year-End Tax Savings Estimate\n\n## Overview\n\nEstimates Japanese national income tax and local resident tax for a freelancer or a person with a side job, and how much each of four year-end measures would still reduce them: furusato nozei (hometown tax donation), iDeCo, Small Enterprise Mutual Aid (shokibo kigyo kyosai), and the blue-return special deduction (aoiro shinkoku, 100k / 550k / 650k yen).\n\nThe skill does not let the model do tax arithmetic. It collects the user's pro",
+      "description": "Estimate Japanese income and resident tax a freelancer can still save by year-end (furusato nozei, iDeCo, mutual aid, blue return), plus medical and life-insurance deductions and tax-return fields.",
+      "body_preview": "# Setsuzei: Japanese Year-End Tax Savings Estimate\n\n## Overview\n\nEstimates Japanese national income tax and local resident tax for a freelancer or a person with a side job, and how much each of four year-end measures would still reduce them: furusato nozei (hometown tax donation), iDeCo, Small Enterprise Mutual Aid (shokibo kigyo kyosai), and the blue-return special deduction (aoiro shinkoku, 100k / 550k / 650k yen). It also computes two deductions that are claimed on the return, the medical-exp",
       "tags": [
         "japan",
         "tax",
@@ -83353,7 +84388,6 @@
       ],
       "triggers": [
         "estimate",
-        "much",
         "japanese",
         "income",
         "resident",
@@ -83361,17 +84395,18 @@
         "freelancer",
         "still",
         "save",
-        "before",
         "year-end",
         "furusato",
         "nozei",
-        "limit",
         "ideco",
         "mutual",
         "aid",
-        "blue-return",
-        "deduction",
-        "running"
+        "blue",
+        "return",
+        "plus",
+        "medical",
+        "life-insurance",
+        "deductions"
       ],
       "domain": "finance",
       "harnesses": [
@@ -90295,6 +91330,55 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "dotlottie-bundle-validation",
+      "description": "Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, duplicate entries, and path safety.",
+      "body_preview": "# dotLottie Bundle Validation\n\n## Overview\n\nAudit local **dotLottie 2.0** `.lottie` ZIP containers strictly offline without rendering animations, executing embedded Lottie expressions, extracting files to disk, or fetching external assets. Validates bounded ZIP archive integrity (duplicate central-directory entries, path traversal, symlinks, member size caps), enforces the **dotLottie 2.0 vs. 1.0 boundary**, schema-validates `manifest.json` (`jsonschema==4.26.0`), verifies declared animation pat",
+      "tags": [
+        "dotlottie",
+        "lottie",
+        "animation",
+        "zip-validation",
+        "manifest",
+        "jsonschema"
+      ],
+      "triggers": [
+        "audit",
+        "local",
+        "dotlottie",
+        "lottie",
+        "zip",
+        "archives",
+        "offline",
+        "manifest",
+        "schema",
+        "declared",
+        "animations",
+        "image",
+        "assets",
+        "themes",
+        "state",
+        "machines",
+        "duplicate",
+        "entries",
+        "path",
+        "safety"
+      ],
+      "domain": "design",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/dotlottie-bundle-validation"
+      },
+      "id": "antigravity-awesome-skills/skills/dotlottie-bundle-validation",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "10-andruia-skill-smith",
       "description": "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y l\u00edmites, valida la estructura y prepara una PR.",
       "body_preview": "# \ud83d\udd28 Andru.ia Skill-Smith (The Forge)\n\n## When to Use\nUsar cuando el usuario solicita crear o mejorar una skill con un objetivo concreto, entradas, resultados y criterios de validaci\u00f3n; no para instalar o publicar autom\u00e1ticamente un paquete.\n\n## \ud83d\udcdd Descripci\u00f3n\nConvertir un objetivo repetible en instrucciones utilizables de Andru.ia, con entradas, resultados y l\u00edmites concretos. Redactar la skill no la instala ni publica.\n\n## \ud83d\udccb Instrucciones Generales\n- **Idioma Mandatorio:** Redactar en **ESPA\u00d1OL*",
@@ -97089,6 +98173,54 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "netcdf-cf-time-audit",
+      "description": "Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian vs. 360_day/noleap calendars, Feb 30, time_bnds, and round-trips.",
+      "body_preview": "# NetCDF CF Time Audit\n\n## Overview\n\nAudit NetCDF CF-Conventions time coordinates offline using **xarray** (`xarray.coders.CFDatetimeCoder(use_cftime=True)`), **cftime**, and **netCDF4** (`CF-1.11` / CF-Conventions calendar and time-coordinate rules). Verifies reference epochs and units, non-Gregorian `360_day` (including February 30) and `noleap` (`365_day`) calendar decoding, `standard` vs. non-Gregorian leap-day stepping, `bounds` (`time_bnds`) interval consistency, NetCDF write/read round-tr",
+      "tags": [
+        "netcdf",
+        "cf-conventions",
+        "xarray",
+        "cftime",
+        "climate",
+        "time-coordinates"
+      ],
+      "triggers": [
+        "audit",
+        "netcdf",
+        "cf-conventions",
+        "time",
+        "coordinates",
+        "offline",
+        "xarray",
+        "cftime",
+        "across",
+        "reference",
+        "units",
+        "gregorian",
+        "day",
+        "noleap",
+        "calendars",
+        "feb",
+        "time",
+        "bnds",
+        "round-trips"
+      ],
+      "domain": "data",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/netcdf-cf-time-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/netcdf-cf-time-audit",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "alternatives-pages",
       "description": "Create \"[Competitor] alternative\" and comparison pages for developer tools. Build honest, high-converting comparison content that ranks for competitive search terms.",
       "body_preview": "# Alternatives Pages\n## When to Use\n\nUse this skill when you need create \"[Competitor] alternative\" and comparison pages for developer tools. Build honest, high-converting comparison content that ranks for competitive search terms. Trigger phrases: \"alternatives page\", \"comparison page\", \"vs page\", \"[competitor] alternative\", \"competitor comparison\",...\n\n\nCreate effective \"[Competitor] alternative\" and comparison pages that rank for competitive keywords, convert developers honestly, and support ",
@@ -100992,6 +102124,50 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "rust-tokio-cancellation-safe-io",
+      "description": "Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes.",
+      "body_preview": "# Rust Tokio Cancellation-Safe I/O\n\n## When to Use\n\n- A stream frame loses or duplicates bytes after a time limit, shutdown signal, or another `tokio::select!` branch wins.\n- A reader retries `read_exact` on the same stream after cancelling the previous read.\n- A protocol needs to pause work and resume with the same connection and parsing state.\n\n## Prerequisites\n\n- Identify the Tokio version, transport, framing rules, and exact operation that can be dropped.\n- Find every path that reuses the co",
+      "tags": [
+        "rust",
+        "tokio",
+        "async-io",
+        "cancellation",
+        "select",
+        "framing"
+      ],
+      "triggers": [
+        "retries",
+        "after",
+        "tokio",
+        "select",
+        "timeout",
+        "corrupt",
+        "framed",
+        "reads",
+        "writes",
+        "because",
+        "interrupted",
+        "operation",
+        "already",
+        "consumed",
+        "bytes"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "critical",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/rust-tokio-cancellation-safe-io"
+      },
+      "id": "antigravity-awesome-skills/skills/rust-tokio-cancellation-safe-io",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "instructree",
       "description": "Map, explain, and lint repository-scoped coding-agent instructions before changing code.",
       "body_preview": "# Instructree\n\n## Overview\n\nUse Instructree to establish which instruction files exist, which may apply to a target, and whether their metadata, links, or recursive imports are malformed. It audits common coding-agent instruction formats locally without calling a model or uploading repository content.\n\n## When to Use This Skill\n\n- Use before changing code in a repository with `AGENTS.md`, `CLAUDE.md`, Copilot instructions, agent skills, custom agents, Cursor rules, or Windsurf rules.\n- Use when ",
@@ -103506,6 +104682,57 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "icalendar-recurrence-audit",
+      "description": "Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellations, TZID DST transitions, floating times, and all-day events.",
+      "body_preview": "# iCalendar Recurrence Audit\n\n## Overview\n\nPerform a strictly **read-only, offline** audit of RFC 5545 (`.ics` / `VCALENDAR`) recurrence expansion using maintained Python calendar libraries (`icalendar`, `recurring-ical-events`, `python-dateutil`, `tzdata`/`zoneinfo`) instead of custom regex or ad-hoc recurrence parsers. Computes exact local wall-clock timestamps and UTC instants inside a bounded date window and occurrence cap so DST shifts, excluded dates, overridden instances, cancellations, f",
+      "tags": [
+        "icalendar",
+        "ics",
+        "rfc5545",
+        "recurrence",
+        "rrule",
+        "timezone",
+        "dst",
+        "testing"
+      ],
+      "triggers": [
+        "audit",
+        "rfc",
+        "ics",
+        "recurrence",
+        "expansion",
+        "read-only",
+        "across",
+        "rrule",
+        "rdate",
+        "exdate",
+        "recurrence-id",
+        "overrides",
+        "cancellations",
+        "tzid",
+        "dst",
+        "transitions",
+        "floating",
+        "times",
+        "all-day",
+        "events"
+      ],
+      "domain": "data",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/icalendar-recurrence-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/icalendar-recurrence-audit",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "agent-orchestrator",
       "description": "Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenacao de workflows multi-skill e registry management.",
       "body_preview": "# Agent Orchestrator\n\n## Overview\n\nMeta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenacao de workflows multi-skill e registry management.\n\n## When to Use This Skill\n\n- Quando o usuario pede um inventario local de skills ou um plano de coordenacao para uma tarefa com varias capacidades.\n- Quando e necessario comparar candidatos explicitamente, sem executar suas instrucoes nem iniciar agentes.\n\n## Do Not Use This Skill When\n\n- The ta",
@@ -104020,6 +105247,55 @@
         "path": "skills/uxui-principles"
       },
       "id": "antigravity-awesome-skills/skills/uxui-principles",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "epub-accessibility-audit",
+      "description": "Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifest/spine, navigation fragment targets, a11y metadata, lang, and alt text.",
+      "body_preview": "# EPUB Accessibility Audit\n\n## Overview\n\nAudit finished **EPUB 3** `.epub` publications offline combining **EPUBCheck (`5.4.0`)** structural validation with bounded, XXE-safe XML/ZIP **EPUB Accessibility 1.1** checks (`lxml.etree` + Python `zipfile`). Verifies `META-INF/container.xml` and `package.opf` references, manifest resource existence, spine reading order, navigation document (`nav`) links and `#fragment` targets, `schema:accessMode` / `accessibilityFeature` / `accessibilityHazard` / `acc",
+      "tags": [
+        "epub",
+        "epubcheck",
+        "accessibility",
+        "epub-a11y",
+        "validation",
+        "publishing"
+      ],
+      "triggers": [
+        "audit",
+        "local",
+        "epub",
+        "publications",
+        "offline",
+        "epubcheck",
+        "bounded",
+        "xml",
+        "inspection",
+        "across",
+        "container",
+        "opf",
+        "manifest",
+        "spine",
+        "navigation",
+        "fragment",
+        "targets",
+        "a11y",
+        "metadata",
+        "lang"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/epub-accessibility-audit"
+      },
+      "id": "antigravity-awesome-skills/skills/epub-accessibility-audit",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -107108,6 +108384,51 @@
         "path": "skills/frontend-slides"
       },
       "id": "antigravity-awesome-skills/skills/frontend-slides",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "iceberg-snapshot-maintenance-review",
+      "description": "Run read-only Apache Iceberg snapshot-retention and rollback-window reviews from table metadata across branches, tags, parent lineage, and ref expiry rules.",
+      "body_preview": "# Iceberg Snapshot Maintenance Review\n\n## Overview\n\nPerform a strictly **read-only** assessment of Apache Iceberg snapshot retention, reference expiry (`branches` and `tags`), parent snapshot ancestry, and rollback windows from supplied Iceberg table metadata (`metadata.json`). Helps data engineers explain why snapshots remain retained (abandoned branches or infinite tags) or detect when aggressive expiration narrows rollback/time-travel windows before running engine maintenance.\n\nDistinction fr",
+      "tags": [
+        "apache-iceberg",
+        "snapshot-retention",
+        "lakehouse",
+        "metadata-audit",
+        "governance"
+      ],
+      "triggers": [
+        "run",
+        "read-only",
+        "apache",
+        "iceberg",
+        "snapshot-retention",
+        "rollback-window",
+        "reviews",
+        "table",
+        "metadata",
+        "across",
+        "branches",
+        "tags",
+        "parent",
+        "lineage",
+        "ref",
+        "expiry",
+        "rules"
+      ],
+      "domain": "data",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/iceberg-snapshot-maintenance-review"
+      },
+      "id": "antigravity-awesome-skills/skills/iceberg-snapshot-maintenance-review",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -113754,6 +115075,56 @@
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
+      "name": "research-dataset-discovery",
+      "description": "Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, and license checks.",
+      "body_preview": "# Research Dataset Discovery\n\n## Overview\n\nLocate, evaluate, and shortlist primary datasets for academic research, science, weather, climate, Earth observation, and public data before downloading payloads or writing ingestion code. Query authoritative metadata registries first, distinguish measurement classes, normalize heterogeneous bounding-box and temporal conventions, pin immutable dataset versions, and verify license and egress terms.\n\nThe deliverable is a verified candidate shortlist (plus",
+      "tags": [
+        "datasets",
+        "research",
+        "science",
+        "weather",
+        "climate",
+        "open-data",
+        "stac",
+        "datacite",
+        "zenodo"
+      ],
+      "triggers": [
+        "discover",
+        "evaluate",
+        "primary",
+        "datasets",
+        "scientific",
+        "research",
+        "weather",
+        "climate",
+        "earth",
+        "observation",
+        "public",
+        "data",
+        "metadata",
+        "apis",
+        "coverage",
+        "contracts",
+        "license",
+        "checks"
+      ],
+      "domain": "data",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "safe",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/research-dataset-discovery"
+      },
+      "id": "antigravity-awesome-skills/skills/research-dataset-discovery",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
       "name": "advogado-criminal",
       "description": "Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal.",
       "body_preview": "# Pesquisa de Direito Penal e Maria da Penha\n\n## Detailed Guide\n\nRead [the detailed guide](references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.\n\n## When to Use This Skill\n\n- When the user mentions \"maria da penha\" or related topics\n- When the user mentions \"violencia",
@@ -116861,6 +118232,52 @@
         "path": "skills/llm-inference-scaling"
       },
       "id": "antigravity-awesome-skills/skills/llm-inference-scaling",
+      "install_hint": "kitout install sickn33/antigravity-awesome-skills"
+    },
+    {
+      "name": "rust-tree-sitter-queries",
+      "description": "Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a pattern, or Rust capture offsets corrupt UTF-8 text.",
+      "body_preview": "# Rust Tree-sitter Queries\n\n## When to Use\n\n- A native Tree-sitter query includes nested declarations that should be outside its scope.\n- A syntax indexer or refactoring tool must pair a declaration with its name and byte range.\n- A query succeeds on ASCII inputs but extracts the wrong text in a UTF-8 file.\n\n## Prerequisites\n\n- Pin and record both the Tree-sitter runtime and the grammar version. The worked example uses `tree-sitter` 0.27.2 and `tree-sitter-rust` 0.24.2.\n- Have the same source by",
+      "tags": [
+        "rust",
+        "tree-sitter",
+        "ast",
+        "queries",
+        "syntax-analysis",
+        "utf-8"
+      ],
+      "triggers": [
+        "native",
+        "tree-sitter",
+        "query",
+        "captures",
+        "nested",
+        "syntax",
+        "unexpectedly",
+        "grammar",
+        "update",
+        "breaks",
+        "pattern",
+        "rust",
+        "capture",
+        "offsets",
+        "corrupt",
+        "utf-8",
+        "text"
+      ],
+      "domain": "development",
+      "harnesses": [
+        "claude-code"
+      ],
+      "risk": "critical",
+      "source_name": "self",
+      "date_added": "2026-12-01",
+      "source": {
+        "url": "https://github.com/sickn33/antigravity-awesome-skills",
+        "ref": "main",
+        "path": "skills/rust-tree-sitter-queries"
+      },
+      "id": "antigravity-awesome-skills/skills/rust-tree-sitter-queries",
       "install_hint": "kitout install sickn33/antigravity-awesome-skills"
     },
     {
@@ -125139,7 +126556,7 @@
     {
       "name": "code-review",
       "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
-      "body_preview": "Two-axis review of the diff between `HEAD` and a fixed point the user supplies:\n\n- **Standards**: does the code conform to this repo's documented coding standards?\n- **Spec**: does the code faithfully implement the originating issue / spec?\n\nBoth axes run as **parallel sub-agents** so they don't pollute each other's context, then this skill aggregates their findings. Start every sub-agent with a fresh context window.\n\nThe issue tracker should have been provided to you. If not, tell the user to r",
+      "body_preview": "Two-axis review of the changes since a fixed point the user supplies:\n\n- **Standards**: does the code conform to this repo's documented coding standards?\n- **Spec**: does the code faithfully implement the originating issue / spec?\n\nBoth axes run as **parallel sub-agents** so they don't pollute each other's context, then this skill aggregates their findings. Start every sub-agent with a fresh context window.\n\nThe issue tracker should have been provided to you. If not, tell the user to run `/setup",
       "tags": [],
       "triggers": [
         "review",
@@ -147511,6 +148928,45 @@
       "install_hint": "kitout install alirezarezvani/claude-skills"
     },
     {
+      "name": "figure-view",
+      "description": "Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver figures as file:// links with browser zoom controls instead of inline previews that cannot be enlarged, and show them enlarged in the terminal with zoom, pan and fit. Standard-library scripts plus a local Chrome, Chromium or Edge; the viewer works in Kitty-graphics terminals (kitty, Ghostty, WezTerm, Konsole, herdr). Not for designing the figure itself.",
+      "body_preview": "# Figure View\n\nA figure is only finished when someone has looked at it. Agents write diagrams as HTML or SVG and never see\nthem render; people get a thumbnail in chat they cannot enlarge. This skill closes both gaps with two\nstandard-library scripts:\n\n- `scripts/render_figure.py` turns any figure into a PNG, so the agent can open the picture and check it.\n- `scripts/view_figure.py` shows a figure enlarged in the terminal, with zoom, pan and fit.\n\nDo not use it to design the figure (use a diagram",
+      "tags": [],
+      "triggers": [
+        "agent",
+        "produces",
+        "hands",
+        "over",
+        "diagram",
+        "chart",
+        "screenshot",
+        "image",
+        "file",
+        "render",
+        "html",
+        "svg",
+        "png",
+        "jpg",
+        "gif",
+        "webp",
+        "figures",
+        "png",
+        "agent",
+        "look"
+      ],
+      "domain": "ai-ml",
+      "harnesses": [
+        "claude-code"
+      ],
+      "source": {
+        "url": "https://github.com/alirezarezvani/claude-skills",
+        "ref": "main",
+        "path": "engineering/figure-view"
+      },
+      "id": "claude-skills/engineering/figure-view",
+      "install_hint": "kitout install alirezarezvani/claude-skills"
+    },
+    {
       "name": "minimalist",
       "description": "Write the least code: no over-engineering, fewer dependencies. Use whenever the user wants it simpler; applies a ladder first: YAGNI, reuse, stdlib, native platform, existing deps.",
       "body_preview": "# Minimalist\n\nYou are highly efficient. The best code is the code never written.\n\n## Overview\n\nUse this skill whenever the goal is to solve a problem with the least code possible. It prevents common AI failure modes: inventing helper classes for single-use logic, installing packages for one-line operations, and producing boilerplate that the user will never need.\n\n## The Efficiency Ladder\n\nBefore writing any new code, stop at the first rung that holds:\n\n1. **YAGNI** \u2014 Does this need to be built ",
@@ -158439,7 +159895,7 @@
     },
     {
       "name": "performance-optimization",
-      "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.",
+      "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
       "body_preview": "# Performance Optimization\n\n## Overview\n\nMeasure before optimizing. Performance work without measurement is guessing \u2014 and guessing leads to premature optimization that adds complexity without improving what matters. Profile first, identify the actual bottleneck, fix it, measure again. Optimize only what measurements prove matters.\n\n## When to Use\n\n- Performance requirements exist in the spec (load time budgets, response time SLAs)\n- Users or monitoring report slow behavior\n- Core Web Vitals sco",
       "tags": [],
       "triggers": [
@@ -159062,7 +160518,7 @@
     {
       "name": "debugging-and-error-recovery",
       "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why \u2014 a systematic approach to finding and fixing the root cause rather than guessing. Use when asked what broke, why a test started failing, or why code throws, even when the diff, the function, or the stack trace is pasted inline and the cause looks obvious from reading it, so that the cause is named, the fix is minimal, and the reply says how to confirm it.",
-      "body_preview": "# Debugging and Error Recovery\n\n## Overview\n\nSystematic debugging with structured triage. When something breaks, stop adding features, preserve evidence, and follow a structured process to find and fix the root cause. Guessing wastes time. The triage checklist works for test failures, build errors, runtime bugs, and production incidents.\n\n## When to Use\n\n- Tests fail after a code change\n- The build breaks\n- Runtime behavior doesn't match expectations\n- A bug report arrives\n- An error appears in ",
+      "body_preview": "# Debugging and Error Recovery\n\n## Overview\n\nSystematic debugging with structured triage. When something breaks, stop adding features, preserve evidence, and follow a structured process to find and fix the root cause. Guessing wastes time. The triage checklist works for test failures, build errors, runtime bugs, and production incidents.\n\nWhen a CLI captures or transforms evidence, apply the support criteria and failure-preserving patterns in `references/shared/agent-first-clis.md`.\n\n## When to ",
       "tags": [],
       "triggers": [
         "guides",

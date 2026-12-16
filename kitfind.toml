@@ -120,3 +120,8 @@ description = "deed.page skill — publish files or a folder to a permanent publ
 url = "https://github.com/t3dotgg/tstack"
 ref = "main"
 description = "The agent skills I use every day — Claude Code and Codex"
+
+[[repo]]
+url = "https://github.com/healthvietnam/healthvietnam.com"
+ref = "main"
+description = "5 evidence-based clinical and nutrition SKILL.md agent skills (lab interpretation, WHO Asia-Pacific nutrition, wellness calculators, medical Q&A) with zero-auth Remote MCP"

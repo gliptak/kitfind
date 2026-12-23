@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T14:19:15.494545+00:00",
+  "generated_at": "2026-12-23T15:42:48.041928+00:00",
   "sources": [
     {
       "url": "https://github.com/obra/superpowers",
       "ref": "main",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
     },
     {
       "url": "https://github.com/sickn33/antigravity-awesome-skills",
       "ref": "main",
-      "commit": "00a4cf931d73804619de50f776cf406a85a77844"
+      "commit": "5e2576fe813d68e492c53034889d00022c74f3e1"
     },
     {
       "url": "https://github.com/mattpocock/skills",
       "ref": "main",
-      "commit": "793bb190af8077b579b3d0e1b6dcfc5f41c21f6f"
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
     },
     {
       "url": "https://github.com/affaan-m/everything-claude-code",
       "ref": "main",
-      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31"
     },
     {
       "url": "https://github.com/le-diegz/claude-skills-registry",
@@ -35,12 +35,12 @@
     {
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "ref": "main",
-      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
+      "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d"
     },
     {
       "url": "https://github.com/addyosmani/agent-skills",
       "ref": "main",
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488"
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
     },
     {
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
@@ -50,27 +50,27 @@
     {
       "url": "https://github.com/coreyhaines31/marketingskills",
       "ref": "main",
-      "commit": "68882ca594fc09dccb6385118df4b06ded66a26e"
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
     },
     {
       "url": "https://github.com/anthropics/skills",
       "ref": "main",
-      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6"
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
     },
     {
       "url": "https://github.com/kepano/obsidian-skills",
       "ref": "main",
-      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
     },
     {
       "url": "https://github.com/Imbad0202/academic-research-skills",
       "ref": "main",
-      "commit": "97ae9e7961b6efd1faf6b3b9161c8460fa3dccd0"
+      "commit": "0d9b09564fc85049a959973f3199411fadad7628"
     },
     {
       "url": "https://github.com/vercel-labs/agent-skills",
       "ref": "main",
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
     },
     {
       "url": "https://github.com/zarazhangrui/frontend-slides",
@@ -85,37 +85,42 @@
     {
       "url": "https://github.com/trailofbits/skills",
       "ref": "main",
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
     },
     {
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "ref": "main",
-      "commit": "2346bcd68bb2958fc6404e894ecf1f98ceb44e45"
+      "commit": "c5478e023169c5a75aa30193aaa4e192e0930979"
     },
     {
       "url": "https://github.com/Xquik-dev/x-twitter-scraper",
       "ref": "master",
-      "commit": "dbf452cc9bb4cbfd6a19cd95e483812e1eddd8cb"
+      "commit": "4891de4c4a649efbfbd5f9fc5cc3c50ddfa887a9"
     },
     {
       "url": "https://github.com/cursor/plugins",
       "ref": "main",
-      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6"
+      "commit": "48669ee2546d78385e7ef9373fa389050f03b910"
     },
     {
       "url": "https://github.com/yylo-dev/yylo-skills",
       "ref": "main",
-      "commit": "a4ec0f656e3027000cb934af40bf32bc2094392a"
+      "commit": "1b93cf8b3d51d3b53bd3f6af41e0bae6bb314d55"
     },
     {
       "url": "https://github.com/f-o-x11/deed-page-skill",
       "ref": "main",
-      "commit": "75fb9a5699251b3838ef1e7237eb986a07af0d07"
+      "commit": "f774073a4268e456444f13032bc0a2bfad8c4fee"
     },
     {
       "url": "https://github.com/t3dotgg/tstack",
       "ref": "main",
-      "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a"
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414"
+    },
+    {
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "ref": "main",
+      "commit": "7334e6a10983ccb5701b15a32908112174cdd4f5"
     }
   ]
 }

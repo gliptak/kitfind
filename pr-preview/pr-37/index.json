@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T17:24:40.581186+00:00",
+  "generated_at": "2026-12-26T17:31:48.804897+00:00",
   "catalog": {
     "sources": [
       {
@@ -8,7 +8,7 @@
         "ref": "main",
         "description": "Agentic skills framework & software development methodology",
         "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
-        "fetched_at": "2026-12-26T17:21:06.031985+00:00",
+        "fetched_at": "2026-12-26T17:29:20.117430+00:00",
         "skill_count": 15
       },
       {
@@ -16,7 +16,7 @@
         "ref": "main",
         "description": "1,400+ agentic skills for Claude Code, Cursor, Codex, Gemini CLI, and more",
         "commit": "9b8cd66379c9243fba7ad4f846e08f1dec3ff0b7",
-        "fetched_at": "2026-12-26T17:21:29.738773+00:00",
+        "fetched_at": "2026-12-26T17:29:41.225072+00:00",
         "skill_count": 12523
       },
       {
@@ -24,7 +24,7 @@
         "ref": "main",
         "description": "Skills for real engineers \u2014 TDD, design, debugging, productivity",
         "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
-        "fetched_at": "2026-12-26T17:21:31.799939+00:00",
+        "fetched_at": "2026-12-26T17:29:43.352584+00:00",
         "skill_count": 39
       },
       {
@@ -32,7 +32,7 @@
         "ref": "main",
         "description": "ECC Tools \u2014 agent harness performance optimization system",
         "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
-        "fetched_at": "2026-12-26T17:21:33.883643+00:00",
+        "fetched_at": "2026-12-26T17:29:45.568141+00:00",
         "skill_count": 1038
       },
       {
@@ -40,7 +40,7 @@
         "ref": "main",
         "description": "Open-source registry of reusable Claude skills",
         "commit": "d5ce8060d289df28aa1468c3f069e07f871038c4",
-        "fetched_at": "2026-12-26T17:21:34.494529+00:00",
+        "fetched_at": "2026-12-26T17:29:46.384925+00:00",
         "skill_count": 5
       },
       {
@@ -48,7 +48,7 @@
         "ref": "main",
         "description": "Curated collection of Claude Code skills",
         "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
-        "fetched_at": "2026-12-26T17:21:36.625507+00:00",
+        "fetched_at": "2026-12-26T17:29:48.722431+00:00",
         "skill_count": 435
       },
       {
@@ -56,7 +56,7 @@
         "ref": "main",
         "description": "AI scientist skills \u2014 biology, chemistry, medicine, and drug discovery",
         "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d",
-        "fetched_at": "2026-12-26T17:21:42.379952+00:00",
+        "fetched_at": "2026-12-26T17:29:56.882868+00:00",
         "skill_count": 177
       },
       {
@@ -64,7 +64,7 @@
         "ref": "main",
         "description": "Production-grade engineering skills for AI coding agents",
         "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
-        "fetched_at": "2026-12-26T17:21:42.843004+00:00",
+        "fetched_at": "2026-12-26T17:29:57.769313+00:00",
         "skill_count": 26
       },
       {
@@ -72,7 +72,7 @@
         "ref": "master",
         "description": "Curated list of Claude skills and tools for workflow automation",
         "commit": "be2a406907dbc61b73e6827ded415c96139d13a2",
-        "fetched_at": "2026-12-26T17:21:43.847022+00:00",
+        "fetched_at": "2026-12-26T17:29:59.001809+00:00",
         "skill_count": 864
       },
       {
@@ -80,7 +80,7 @@
         "ref": "main",
         "description": "Marketing skills \u2014 CRO, copywriting, SEO, analytics, and growth engineering",
         "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
-        "fetched_at": "2026-12-26T17:21:44.401442+00:00",
+        "fetched_at": "2026-12-26T17:29:59.864241+00:00",
         "skill_count": 53
       },
       {
@@ -88,7 +88,7 @@
         "ref": "main",
         "description": "Anthropic's official public Agent Skills repository",
         "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
-        "fetched_at": "2026-12-26T17:21:44.869164+00:00",
+        "fetched_at": "2026-12-26T17:30:01.147367+00:00",
         "skill_count": 20
       },
       {
@@ -96,7 +96,7 @@
         "ref": "main",
         "description": "Skills for Obsidian \u2014 Markdown, Bases, JSON Canvas, and CLI tools",
         "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
-        "fetched_at": "2026-12-26T17:21:45.184040+00:00",
+        "fetched_at": "2026-12-26T17:30:01.703512+00:00",
         "skill_count": 7
       },
       {
@@ -104,7 +104,7 @@
         "ref": "main",
         "description": "Academic research pipeline: research \u2192 write \u2192 review \u2192 revise \u2192 finalize",
         "commit": "5eb1e98ca6b98bbf47069ef25896ec1c675ea070",
-        "fetched_at": "2026-12-26T17:21:46.867461+00:00",
+        "fetched_at": "2026-12-26T17:30:03.684169+00:00",
         "skill_count": 5
       },
       {
@@ -112,7 +112,7 @@
         "ref": "main",
         "description": "Vercel's official collection of agent skills",
         "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
-        "fetched_at": "2026-12-26T17:21:47.321036+00:00",
+        "fetched_at": "2026-12-26T17:30:04.529609+00:00",
         "skill_count": 9
       },
       {
@@ -120,7 +120,7 @@
         "ref": "main",
         "description": "Create beautiful slides using a coding agent's frontend skills",
         "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
-        "fetched_at": "2026-12-26T17:21:47.656390+00:00",
+        "fetched_at": "2026-12-26T17:30:05.168978+00:00",
         "skill_count": 1
       },
       {
@@ -128,7 +128,7 @@
         "ref": "main",
         "description": "Comprehensive AI research and engineering skills library",
         "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
-        "fetched_at": "2026-12-26T17:21:48.698277+00:00",
+        "fetched_at": "2026-12-26T17:30:06.479620+00:00",
         "skill_count": 98
       },
       {
@@ -136,7 +136,7 @@
         "ref": "main",
         "description": "Security research, vulnerability detection, and audit workflow skills",
         "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
-        "fetched_at": "2026-12-26T17:21:49.572037+00:00",
+        "fetched_at": "2026-12-26T17:30:07.655532+00:00",
         "skill_count": 100
       },
       {
@@ -144,7 +144,7 @@
         "ref": "main",
         "description": "Compound engineering skills plugin",
         "commit": "335655b926dd025aca4f66d019f9623a866db97c",
-        "fetched_at": "2026-12-26T17:21:50.324175+00:00",
+        "fetched_at": "2026-12-26T17:30:08.769601+00:00",
         "skill_count": 37
       },
       {
@@ -152,7 +152,7 @@
         "ref": "master",
         "description": "Xquik skill for X/Twitter data, monitoring, MCP, and API workflows",
         "commit": "c906398fd8d0560070eb62c0d0fc79ac94ad4450",
-        "fetched_at": "2026-12-26T17:21:51.138077+00:00",
+        "fetched_at": "2026-12-26T17:30:09.933538+00:00",
         "skill_count": 3
       },
       {
@@ -160,7 +160,7 @@
         "ref": "main",
         "description": "Cursor's official skills and plugins repository",
         "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
-        "fetched_at": "2026-12-26T17:21:52.039852+00:00",
+        "fetched_at": "2026-12-26T17:30:11.180631+00:00",
         "skill_count": 186
       },
       {
@@ -168,7 +168,7 @@
         "ref": "main",
         "description": "YYLO agent skills \u2014 Ledger tasks, wiki, workflows, artifacts, and benchmarks for coding agents",
         "commit": "1b93cf8b3d51d3b53bd3f6af41e0bae6bb314d55",
-        "fetched_at": "2026-12-26T17:21:52.461736+00:00",
+        "fetched_at": "2026-12-26T17:30:11.778723+00:00",
         "skill_count": 8
       },
       {
@@ -176,7 +176,7 @@
         "ref": "main",
         "description": "deed.page skill \u2014 publish files or a folder to a permanent public URL with one curl request",
         "commit": "f774073a4268e456444f13032bc0a2bfad8c4fee",
-        "fetched_at": "2026-12-26T17:21:52.757733+00:00",
+        "fetched_at": "2026-12-26T17:30:12.402074+00:00",
         "skill_count": 1
       },
       {
@@ -184,7 +184,7 @@
         "ref": "main",
         "description": "The agent skills I use every day \u2014 Claude Code and Codex",
         "commit": "b4260d887cf22bd26617cdf86847138577d46414",
-        "fetched_at": "2026-12-26T17:21:52.973085+00:00",
+        "fetched_at": "2026-12-26T17:30:12.829656+00:00",
         "skill_count": 10
       },
       {
@@ -192,7 +192,7 @@
         "ref": "main",
         "description": "5 evidence-based clinical and nutrition SKILL.md agent skills (lab interpretation, WHO Asia-Pacific nutrition, wellness calculators, medical Q&A) with zero-auth Remote MCP",
         "commit": "7334e6a10983ccb5701b15a32908112174cdd4f5",
-        "fetched_at": "2026-12-26T17:21:53.827602+00:00",
+        "fetched_at": "2026-12-26T17:30:14.007532+00:00",
         "skill_count": 5
       }
     ],
@@ -345,7 +345,7 @@
         "sales-intelligence": 1,
         "conversation-intelligence": 1
       },
-      "generated_at": "2026-12-26T17:21:53.904532+00:00"
+      "generated_at": "2026-12-26T17:30:14.069454+00:00"
     }
   },
   "skills": [

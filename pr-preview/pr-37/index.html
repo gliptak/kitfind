@@ -104,32 +104,49 @@
   footer a:hover { text-decoration: underline; }
   .repo-corner {
     position: fixed;
-    top: 22px;
-    right: -48px;
-    width: 200px;
-    transform: rotate(45deg);
-    background: var(--teal);
-    color: var(--bg);
-    text-align: center;
-    font-size: 13px;
-    font-weight: 700;
-    line-height: 34px;
-    text-decoration: none;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+    top: 0;
+    right: 0;
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
     z-index: 100;
+    pointer-events: none;
   }
-  .repo-corner:hover { background: #5eead4; }
-  .repo-corner:focus-visible {
+  .repo-corner a {
+    position: absolute;
+    top: 39px;
+    right: -53px;
+    width: 200px;
+    padding: 7px 0;
+    transform: rotate(45deg);
+    background: #24292f;
+    border-top: 1px dashed rgba(255,255,255,0.65);
+    border-bottom: 1px dashed rgba(255,255,255,0.65);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+    pointer-events: auto;
+  }
+  .repo-corner a:hover { background: #3b444e; }
+  .repo-corner a:focus-visible {
     outline: 3px solid #fff;
-    outline-offset: -6px;
+    outline-offset: -5px;
   }
   @media (max-width: 600px) {
     .repo-corner {
-      top: 16px;
-      right: -52px;
-      width: 180px;
+      width: 120px;
+      height: 120px;
+    }
+    .repo-corner a {
+      top: 28px;
+      right: -54px;
+      width: 170px;
+      padding: 6px 0;
       font-size: 11px;
-      line-height: 30px;
     }
   }
   .hidden { display: none !important; }
@@ -137,11 +154,12 @@
 </head>
 <body>
 
-<a class="repo-corner"
-   href="https://github.com/gliptak/kitfind"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Star this repository on GitHub">Star this repo</a>
+<div class="repo-corner">
+  <a href="https://github.com/gliptak/kitfind"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Star this repository on GitHub">Star this repo</a>
+</div>
 
 <div class="container">
   <header>

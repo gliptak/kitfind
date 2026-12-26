@@ -102,10 +102,46 @@
   }
   footer a { color: var(--teal); text-decoration: none; }
   footer a:hover { text-decoration: underline; }
+  .repo-corner {
+    position: fixed;
+    top: 22px;
+    right: -48px;
+    width: 200px;
+    transform: rotate(45deg);
+    background: var(--teal);
+    color: var(--bg);
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 34px;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+    z-index: 100;
+  }
+  .repo-corner:hover { background: #5eead4; }
+  .repo-corner:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: -6px;
+  }
+  @media (max-width: 600px) {
+    .repo-corner {
+      top: 16px;
+      right: -52px;
+      width: 180px;
+      font-size: 11px;
+      line-height: 30px;
+    }
+  }
   .hidden { display: none !important; }
 </style>
 </head>
 <body>
+
+<a class="repo-corner"
+   href="https://github.com/gliptak/kitfind"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Star this repository on GitHub">Star this repo</a>
 
 <div class="container">
   <header>
